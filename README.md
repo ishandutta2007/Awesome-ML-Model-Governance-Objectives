@@ -62,78 +62,78 @@ The sector is **moderately fragmented**: hyperscalers (Databricks, Microsoft, AW
 
 ## 🔓 Open-Source GitHub Projects
 
-*(Sorted by GitHub Stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
-- **[Langfuse (`langfuse/langfuse`)](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+- **[Langfuse (`langfuse/langfuse`)](https://github.com/langfuse/langfuse)** [![GitHub_Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
   Open-source LLM engineering, prompt versioning, evaluation scoring, and production trace auditing.
 
-- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Linux Foundation open-source MLOps platform providing model registries, `mlflow.evaluate()` objective threshold gates, Champion/Challenger aliases, and full artifact lineage.
 
-- **[SHAP (`shap/shap`)](https://github.com/shap/shap)** [![GitHub stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
+- **[SHAP (`shap/shap`)](https://github.com/shap/shap)** [![GitHub_Stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
   Industry-standard game-theoretic open-source explainability library computing feature attributions to audit and justify individual and global model predictions.
 
-- **[DVC (`iterative/dvc`)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (`iterative/dvc`)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Open-source version control system for machine learning models, datasets, and reproducible experiment pipelines.
 
-- **[Arize Phoenix (`Arize-ai/phoenix`)](https://github.com/Arize-ai/phoenix)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
+- **[Arize Phoenix (`Arize-ai/phoenix`)](https://github.com/Arize-ai/phoenix)** [![GitHub_Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
   Open-source AI observability and evaluation platform built on OpenTelemetry for benchmarking LLM/ML objectives, tracing failures, and auditing datasets.
 
-- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Declarative data quality contracts ensuring upstream feature pipelines meet model input assumptions.
 
-- **[Evidently AI (`evidentlyai/evidently`)](https://github.com/evidentlyai/evidently)** [![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
+- **[Evidently AI (`evidentlyai/evidently`)](https://github.com/evidentlyai/evidently)** [![GitHub_Stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
   Apache-2.0 open-source ML and LLM evaluation framework providing 100+ built-in metrics and test suites for data drift, model performance, and CI/CD quality gates.
 
-- **[Guardrails AI (`guardrails-ai/guardrails`)](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI (`guardrails-ai/guardrails`)](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Open-source Python framework enforcing input/output validation policies, PII redaction, and structural/safety objectives on production LLM applications.
 
-- **[Giskard (`Giskard-AI/giskard`)](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard (`Giskard-AI/giskard`)](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Open-source testing and quality assurance framework automatically scanning ML models and LLMs for bias, hallucinations, robustness, and compliance vulnerabilities.
 
-- **[ZenML (`zenml-io/zenml`)](https://github.com/zenml-io/zenml)** [![GitHub stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+- **[ZenML (`zenml-io/zenml`)](https://github.com/zenml-io/zenml)** [![GitHub_Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
   Extensible open-source MLOps framework featuring a Model Control Plane unifying objective metadata, artifact lineage, and automated promotion pipelines.
 
-- **[Deepchecks (`deepchecks/deepchecks`)](https://github.com/deepchecks/deepchecks)** [![GitHub stars](https://img.shields.io/github/stars/deepchecks/deepchecks?style=social&color=white)](https://github.com/deepchecks/deepchecks/stargazers)  
+- **[Deepchecks (`deepchecks/deepchecks`)](https://github.com/deepchecks/deepchecks)** [![GitHub_Stars](https://img.shields.io/github/stars/deepchecks/deepchecks?style=social&color=white)](https://github.com/deepchecks/deepchecks/stargazers)  
   Open-source validation suite executing automated checks for data integrity, distribution drift, and model objective thresholds across tabular, vision, and NLP pipelines.
 
-- **[TruLens (`truera/trulens`)](https://github.com/truera/trulens)** [![GitHub stars](https://img.shields.io/github/stars/truera/trulens?style=social&color=white)](https://github.com/truera/trulens/stargazers)  
+- **[TruLens (`truera/trulens`)](https://github.com/truera/trulens)** [![GitHub_Stars](https://img.shields.io/github/stars/truera/trulens?style=social&color=white)](https://github.com/truera/trulens/stargazers)  
   Programmatic feedback functions evaluating groundedness, relevance, and safety objectives in RAG and agentic apps.
 
-- **[IBM AI Fairness 360 (`Trusted-AI/AIF360`)](https://github.com/Trusted-AI/AIF360)** [![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social&color=white)](https://github.com/Trusted-AI/AIF360/stargazers)  
+- **[IBM AI Fairness 360 (`Trusted-AI/AIF360`)](https://github.com/Trusted-AI/AIF360)** [![GitHub_Stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social&color=white)](https://github.com/Trusted-AI/AIF360/stargazers)  
   Linux Foundation AI & Data open-source toolkit offering 70+ fairness metrics and bias mitigation algorithms for auditing ML models against demographic disparity.
 
-- **[WhyLogs (`whylabs/whylogs`)](https://github.com/whylabs/whylogs)** [![GitHub stars](https://img.shields.io/github/stars/whylabs/whylogs?style=social&color=white)](https://github.com/whylabs/whylogs/stargazers)  
+- **[WhyLogs (`whylabs/whylogs`)](https://github.com/whylabs/whylogs)** [![GitHub_Stars](https://img.shields.io/github/stars/whylabs/whylogs?style=social&color=white)](https://github.com/whylabs/whylogs/stargazers)  
   Lightweight open-source data and ML logging library generating statistical profiles for zero-PII drift monitoring and data quality assertions.
 
-- **[OpenLineage (`OpenLineage/OpenLineage`)](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage (`OpenLineage/OpenLineage`)](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   Open standard capturing end-to-end metadata lineage from raw data ingestion through feature engineering to model training.
 
-- **[Alibi Detect & Alibi Explain (`SeldonIO/alibi-detect`)](https://github.com/SeldonIO/alibi-detect)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
+- **[Alibi Detect & Alibi Explain (`SeldonIO/alibi-detect`)](https://github.com/SeldonIO/alibi-detect)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
   Open-source Python libraries focused on outlier, adversarial, and drift detection alongside black-box and white-box model explanations.
 
-- **[Fairlearn (`fairlearn/fairlearn`)](https://github.com/fairlearn/fairlearn)** [![GitHub stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
+- **[Fairlearn (`fairlearn/fairlearn`)](https://github.com/fairlearn/fairlearn)** [![GitHub_Stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
   Community-driven open-source Python toolkit enabling data scientists to assess and mitigate fairness-related harms and disparity across sensitive groups.
 
-- **[NannyML (`NannyML/nannyml`)](https://github.com/NannyML/nannyml)** [![GitHub stars](https://img.shields.io/github/stars/NannyML/nannyml?style=social&color=white)](https://github.com/NannyML/nannyml/stargazers)  
+- **[NannyML (`NannyML/nannyml`)](https://github.com/NannyML/nannyml)** [![GitHub_Stars](https://img.shields.io/github/stars/NannyML/nannyml?style=social&color=white)](https://github.com/NannyML/nannyml/stargazers)  
   Open-source post-deployment ML monitoring library estimating real-world model performance and detecting silent concept drift even without ground-truth labels.
 
-- **[KITOps (`kitops-ml/kitops`)](https://github.com/kitops-ml/kitops)** [![GitHub stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
+- **[KITOps (`kitops-ml/kitops`)](https://github.com/kitops-ml/kitops)** [![GitHub_Stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
   CNCF sandbox open-source standard packaging models, evaluation reports, datasets, and code into cryptographically signed OCI `ModelKits` for auditable governance.
 
-- **[ModelScan (`protectai/modelscan`)](https://github.com/protectai/modelscan)** [![GitHub stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
+- **[ModelScan (`protectai/modelscan`)](https://github.com/protectai/modelscan)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
   Open-source security scanner for serialized ML models (Pickle, SavedModel, H5) detecting unsafe code execution and supply-chain vulnerabilities before deployment.
 
-- **[Aequitas (`dssg/aequitas`)](https://github.com/dssg/aequitas)** [![GitHub stars](https://img.shields.io/github/stars/dssg/aequitas?style=social&color=white)](https://github.com/dssg/aequitas/stargazers)  
+- **[Aequitas (`dssg/aequitas`)](https://github.com/dssg/aequitas)** [![GitHub_Stars](https://img.shields.io/github/stars/dssg/aequitas?style=social&color=white)](https://github.com/dssg/aequitas/stargazers)  
   Open-source bias and fairness audit toolkit tailored for machine learning risk assessments.
 
-- **[Model Card Toolkit (`tensorflow/model-card-toolkit`)](https://github.com/tensorflow/model-card-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers)  
+- **[Model Card Toolkit (`tensorflow/model-card-toolkit`)](https://github.com/tensorflow/model-card-toolkit)** [![GitHub_Stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers)  
   Open-source toolkit automating the generation of standardized Model Cards documenting intended use, evaluation objectives, ethical considerations, and limitations.
 
-- **[Kubeflow Model Registry (`kubeflow/model-registry`)](https://github.com/kubeflow/model-registry)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
+- **[Kubeflow Model Registry (`kubeflow/model-registry`)](https://github.com/kubeflow/model-registry)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
   CNCF-backed cloud-native repository governing ML and LLM model metadata, custom properties, and deployment stage approvals across Kubernetes.
 
-- **[Credo AI Lens (`credo-ai/credoai_lens`)](https://github.com/credo-ai/credoai_lens)** [![GitHub stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
+- **[Credo AI Lens (`credo-ai/credoai_lens`)](https://github.com/credo-ai/credoai_lens)** [![GitHub_Stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
   Open-source AI governance assessment framework evaluating ML models for fairness, performance, privacy, and security against regulatory compliance profiles.
 
 > **💡 Frameworks for building custom systems**: Combine **MLflow** or **ZenML** (for objective tracking & Champion/Challenger gates) with **Evidently AI / Giskard** (for CI/CD drift & bias validation), **Fairlearn / SHAP** (for compliance audits), and **Model Card Toolkit + ModelScan** for a complete, audit-ready open-source AI governance stack.
